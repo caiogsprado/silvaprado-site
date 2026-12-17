@@ -163,7 +163,7 @@
     }
   }
 
-  var ROTULOS = { inventario: "inventário", divorcio: "divórcio ou fim de união estável", empresa: "abertura de empresa", marca: "registro de marca", outro: "outro assunto" };
+  var ROTULOS = { familia: "um assunto de família", inventario: "herança e inventário", divorcio: "divórcio ou fim de união estável", imovel: "um assunto de imóvel", consumidor: "um assunto de consumidor", trabalho: "um assunto de trabalho", empresa: "um assunto de empresa", marca: "registro de marca", dividas: "dívidas e cobranças", impostos: "impostos", criminal: "um assunto criminal", transito: "um assunto de trânsito", inss: "aposentadoria e INSS", outro: "outro assunto" };
   function assuntoLegivel(dados) {
     return ROTULOS[dados.assunto] || dados.assunto_pagina || "um atendimento";
   }

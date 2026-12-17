@@ -433,6 +433,43 @@ details.perguntas > div { padding-bottom: 0.9rem; }
 .faixa-inicio section { max-width: var(--texto); }
 .faixa-inicio h2 { font-size: 1.4rem; margin-top: 2.25rem; }
 
+/* ---------------------------------------------------------------- áreas de atuação (17/12/2026: full service) */
+
+.faixa-areas { background: var(--papel-cinza); border-bottom: 1px solid var(--nevoa-clara); }
+.faixa-areas-miolo { max-width: var(--pagina); margin: 0 auto; padding: 2.5rem var(--margem) 3rem; }
+.faixa-areas h2 { font-size: 1.7rem; margin: 0 0 1.5rem; }
+.areas-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13.5rem, 1fr));
+  gap: 0.75rem;
+}
+.areas-lista a {
+  display: block;
+  height: 100%;
+  padding: 1rem 1.1rem;
+  background: var(--papel);
+  border: 1px solid var(--nevoa);
+  border-radius: 4px;
+  text-decoration: none;
+  color: var(--tinta);
+}
+.areas-lista a:hover { border-color: var(--pedra-escura); }
+.areas-lista strong { display: block; font-family: var(--sans); font-size: 1.15rem; font-weight: 500; }
+.areas-lista span { display: block; margin-top: 0.25rem; font-size: 0.98rem; line-height: 1.4; color: var(--tinta-suave); }
+.faixa-titulo { max-width: var(--pagina); margin: 2.5rem auto 0; padding: 0 var(--margem); font-size: 1.7rem; }
+.pagina-areas .areas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  column-gap: clamp(1.5rem, 4vw, 3rem);
+  max-width: none;
+}
+.pagina-areas .areas h2 { font-size: 1.35rem; margin-top: 2rem; }
+.pagina-areas .areas ul { margin-top: 0.5rem; }
+.pagina-areas .areas li, .pagina-areas .entrada, .pagina-inicio .abertura-sub { text-align: left; hyphens: manual; }
+
 /* ---------------------------------------------------------------- botões e formulários */
 
 .botao {
