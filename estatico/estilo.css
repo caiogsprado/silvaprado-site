@@ -111,15 +111,8 @@ a:hover { color: var(--pedra-escura); text-decoration-color: currentColor; }
 }
 .monograma { width: 2.75rem; height: 2.75rem; flex: none; }
 .monograma-letra { font-family: var(--serif); font-size: 25px; font-weight: 500; fill: #ffffff; }
-.marca-nome {
-  font-family: var(--sans);
-  font-weight: 400;
-  font-size: 0.95rem;
-  letter-spacing: 0.28em;
-  text-transform: uppercase;
-  line-height: 1.3;
-  margin: 0;
-}
+/* o nome é a arte do logo (nome-silva-prado.svg, do Contratos/marcas/silva-prado), nunca texto redigitado: ordem dele, 21/12/2026 */
+.marca-nome { width: 11.5rem; height: auto; display: block; }
 .menu ul, .menu-movel ul {
   list-style: none;
   margin: 0;
@@ -190,10 +183,10 @@ a:hover { color: var(--pedra-escura); text-decoration-color: currentColor; }
 @media (max-width: 62rem) {
   .menu { display: none; }
   .menu-movel { display: block; }
-  .marca-nome { font-size: 0.8rem; letter-spacing: 0.22em; }
+  .marca-nome { width: 9.75rem; }
   .topo-whatsapp { display: none; }
 }
-@media (max-width: 24rem) {
+@media (max-width: 21rem) {
   .marca-nome { display: none; }
 }
 
@@ -632,7 +625,7 @@ input[aria-invalid="true"], select[aria-invalid="true"] { border-color: var(--al
 }
 .rodape-marca { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
 .monograma-rodape { width: 2.25rem; height: 2.25rem; }
-.rodape .marca-nome { color: var(--tinta); }
+.rodape .marca-nome { width: 9.75rem; }
 .rodape p { margin: 0 0 0.75rem; }
 .rodape a { color: var(--tinta-suave); }
 
